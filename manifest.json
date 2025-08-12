@@ -1,0 +1,10 @@
+{
+  "id": "druids-magic-little-adhd-helper",
+  "name": "Druid’s Magic Little ADHD Helper",
+  "version": "0.1.0",
+  "minAppVersion": "0.15.0",
+  "description": "Micro-takenapp voor ADHD met uil, 2‑minuten sprint, tiny steps, confetti en vogelgeluid. Licht thema standaard, donker optioneel.",
+  "author": "Elian Luciano Erasmus (voor FiekeB)",
+  "authorUrl": "https://github.com/FiekeB",
+  "isDesktopOnly": false
+}

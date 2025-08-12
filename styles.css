@@ -1,0 +1,15 @@
+:root { --bg:#f5fbf7; --card:#ffffff; --ink:#1b2a22; --ink-2:#4b6a5a; --primary:#2fbf71; --primary-ink:#ffffff; --confetti:#6bd3a0; --accent:#155d39; }
+body.mli-dark { --bg:#0f1f17; --card:#14271e; --ink:#e8f4ed; --ink-2:#b9d0c2; --primary:#91d39f; --primary-ink:#05200f; --confetti:#9be7aa; --accent:#91d39f; }
+.mli-wrap{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--ink);background:var(--bg);height:100%;display:flex;flex-direction:column}
+.mli-card{background:var(--card);border-radius:12px;margin:.5rem;padding:1rem;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.mli-row{display:grid;grid-template-columns:1fr auto;gap:.5rem;align-items:center}
+.mli-btn{padding:.6rem 1rem;border-radius:12px;border:1px solid transparent;cursor:pointer;font-weight:600}
+.mli-btn.primary{background:var(--primary);color:var(--primary-ink)}
+.mli-btn.secondary{background:#ecf6ef;color:var(--ink)}
+.mli-btn.ghost{background:transparent;color:var(--accent);border-color:#d8eee2}
+.mli-list{list-style:none;margin:.5rem 0 0;padding:0}
+.mli-list li{display:grid;grid-template-columns:auto 1fr auto;gap:.6rem;align-items:center;padding:.5rem;border:1px solid #d8eee2;border-radius:10px;margin-bottom:.4rem}
+.mli-big{font-size:2rem;text-align:center;margin:.2rem 0 .6rem}
+.mli-pet{font-size:3rem;text-align:center}
+.mli-hint{color:var(--ink-2);min-height:2rem}
+.mli-list input[type='checkbox']{width:1.1rem;height:1.1rem;accent-color:var(--primary)}
